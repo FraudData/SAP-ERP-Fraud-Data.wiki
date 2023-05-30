@@ -4,3 +4,5 @@ This wiki provides additional information on the SAP ERP data sets that can be u
 
 [Generation of Synthetic SAP ERP Data](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/wiki/Generation-of-Synthetic-SAP-ERP-Data)
 
+[Legitimate Business Cases and Fraud Cases](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/wiki/Legitimate-Business-Cases-and-Fraud-Cases)
+
