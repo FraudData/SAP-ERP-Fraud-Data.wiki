@@ -6,5 +6,7 @@ This wiki provides additional information on the SAP ERP data sets that can be u
 
 [Legitimate Business Cases and Fraud Cases](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/wiki/Legitimate-Business-Cases-and-Fraud-Cases)
 
+[SAP ERP Data Sets](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/wiki/SAP-ERP-Data-Sets)
+
 
 
