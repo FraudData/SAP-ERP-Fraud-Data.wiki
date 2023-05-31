@@ -19,5 +19,7 @@ Variant 1 in Figure 2,  shows an example of an O2C process for materials (sellin
 
 ![Appendix_O2C](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/assets/114564986/6c77ee68-4eaa-439b-a278-a5e35bdb7258)  
 
-**Fig. 2: O2C process variants**
+**Fig. 2: O2C process variants**  
+
+In Variant 2, the O2C process starts with the creation of the sales order. Step 1 and Step 2 are omitted. After creating the billing document an additional step is inserted into Variant 3 to display the customer line items (transaction FBL5N).
 
