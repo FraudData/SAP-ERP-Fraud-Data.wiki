@@ -25,7 +25,7 @@ Personal Purchases (Larceny) for personal enrichment can be facilitated by a lac
 
 Figure 4 provides an overview of the fraud cases in the O2C process. The process steps that distinguish the fraud cases from the legitimate business cases are highlighted. In addition, the necessary SAP transaction codes are added.
 
-![Frauds_O2C](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/assets/114564986/5973b886-4105-4c23-9c33-1cb6dfaa34cc)
+![Frauds_O2C](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/assets/114564986/900a7ba9-7705-434e-bc5d-d364a0a06d90)
 
 **Fig. 4: Fraud Cases in the O2C process**  
 
