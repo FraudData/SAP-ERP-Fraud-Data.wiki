@@ -2,7 +2,7 @@
 
 This wiki provides additional information on the SAP ERP data sets that can be used for fraud detection. You can find information on the included legitimate business processes and fraud cases, on the data generation process and on the three provided data sets themselves.
 
-[Legitimate Business Cases](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/wiki/Legitimate-Business-Cases-and-Fraud-Cases)  
+[Legitimate Business Cases](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/wiki/Legitimate-Business-Cases)  
 
 [Fraud Cases](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/wiki/Fraud-Cases)
 
