@@ -23,6 +23,12 @@ Personal Purchases (Larceny) for personal enrichment can be facilitated by a lac
 
 ### Frauds in the Order-to-Cash Process  
 
+Figure 4 provides an overview of the fraud cases in the O2C process. The process steps that distinguish the fraud cases from the legitimate business cases are highlighted. In addition, the necessary SAP transaction codes are added.
+
 ![Frauds_O2C](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/assets/114564986/c5004d75-5d11-4f88-b288-aaa43fa135ee)  
 
-**Fig. 4: Fraud Cases in the O2C process**
+**Fig. 4: Fraud Cases in the O2C process**  
+
+Kickback Fraud is also found in the O2C process. However, instead of unduly increasing prices in the purchase order, kickback fraud in the O2C process involves illegitimately decreasing prices in the sales order. Likewise the fraudster may grant unjustified discounts. Fraudster and customer share the amount saved.  
+
+In case of Theft of Materials (Larceny), a customer orders goods, but before shipping the address is changed, and afterwards it may be changed back again, such that the goods are delivered to the wrong address. 
