@@ -1,3 +1,0 @@
-Figure \ref{fig:O2C_Appendix} shows the three variants of the legitimate O2C process mentioned in Section \ref{sec:O2C}. Variant 1 corresponds to Figure \ref{fig:O2C}.
-
-In Variant 2, the O2C process starts with the creation of the sales order. Step 1 and Step 2 are omitted. After creating the billing document an additional step is inserted into Variant 3 to display the customer line items (transaction FBL5N).
