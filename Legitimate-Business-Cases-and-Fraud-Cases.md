@@ -8,4 +8,8 @@ Figure 1 shows the six variants of the legitimate P2P process.
 
 **Fig. 1: P2P process variants**
 
-If no other information is given, only one product is ordered in any other variant as well. In Variant 2 the PO is created without reference to a PR, such that Step 1 is omitted. The same applies to Variant 3. In addition, the release of the PO is omitted since the value of the release limit is not exceeded. Therefore, Step 3 is not required. Variant 4 equals Variant 3. In order to distinguish Variant 4 from Variant 3, two products are ordered. In Variant 5, a PO release is not required (Step 3). Step 1 and Step 3 are omitted in Variant 6. Additionally, after entering the invoice the respective accounting document is changed (using transaction FB02) in a legitimate manner.
+If no other information is given, only one product is ordered in any other variant as well. In Variant 2 the PO is created without reference to a PR, such that Step 1 is omitted. The same applies to Variant 3. In addition, the release of the PO is omitted since the value of the release limit is not exceeded. Therefore, Step 3 is not required. Variant 4 equals Variant 3. In order to distinguish Variant 4 from Variant 3, two products are ordered. In Variant 5, a PO release is not required (Step 3). Step 1 and Step 3 are omitted in Variant 6. Additionally, after entering the invoice the respective accounting document is changed (using transaction FB02) in a legitimate manner.  
+
+
+
+### The Order-to-Cash Process
