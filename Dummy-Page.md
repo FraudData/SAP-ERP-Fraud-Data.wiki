@@ -15,6 +15,4 @@
 | **Theft of Materials (Larceny)**  | x | x | x |
 
 
-- Beschreibung und Wertebereiche der Feature  
-- CSV Dateien  
-- Verweise in Paper
+
