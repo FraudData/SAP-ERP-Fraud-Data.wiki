@@ -16,7 +16,19 @@ In the vendor master, a new vendor is created that equals a regular vendor excep
 
 In case of a Kickback Fraud, the fraudster increases the purchase price for a purchase order placed with a vendor, so that the vendor receives a higher payment. Afterwards, the fraudster and vendor share the difference.  
 
-Personal Purchases (Larceny) for personal enrichment can be facilitated by a lack of SoD. The SAP transaction MEAN is used to create a new delivery address (e.g. a private address) within the company's central address management. After creating the purchase order, the previously created delivery address is used to overwrite the valid company address. The goods receipt is posted in the company, but the goods were actually received at the fiddled address.
+Personal Purchases (Larceny) for personal enrichment can be facilitated by a lack of SoD. The SAP transaction MEAN is used to create a new delivery address (e.g. a private address) within the company's central address management. After creating the purchase order, the previously created delivery address is used to overwrite the valid company address. The goods receipt is posted in the company, but the goods were actually received at the fiddled address.  
+
+
+The frauds executed are based on the following business process variants:  
+
+|            | P2P Variant 1  | P2P Variant 2 | P2P Variant 3 | P2P Variant 4 | P2P Variant 5 | P2P Variant 6 |
+| ---------- | -------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| **One-time Vendor Fraud** | x | x | x | x | x | x |
+| **Vendor Flip Flop**  | x | x | x | x | x | x |
+| **Redirected Payment to Different Payee**  | x | x | x | x | x | x |
+| **Similar Vendors (Shell Company)**  | x | x | x | x | x | x |
+| **Kickback Fraud**  | x | x | x | x | x | x |
+| **Personal Purchases (Larceny)**  | x | x | x | x | x | x |
 
 
 
@@ -31,4 +43,6 @@ Figure 4 provides an overview of the fraud cases in the O2C process. The process
 
 Kickback Fraud is also found in the O2C process. However, instead of unduly increasing prices in the purchase order, kickback fraud in the O2C process involves illegitimately decreasing prices in the sales order. Likewise the fraudster may grant unjustified discounts. Fraudster and customer share the amount saved.  
 
-In case of Theft of Materials (Larceny), a customer orders goods, but before shipping the address is changed, and afterwards it may be changed back again, such that the goods are delivered to the wrong address. 
+In case of Theft of Materials (Larceny), a customer orders goods, but before shipping the address is changed, and afterwards it may be changed back again, such that the goods are delivered to the wrong address.  
+
+The frauds executed are based on the following business process variants:  
