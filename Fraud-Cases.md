@@ -46,3 +46,8 @@ Kickback Fraud is also found in the O2C process. However, instead of unduly incr
 In case of Theft of Materials (Larceny), a customer orders goods, but before shipping the address is changed, and afterwards it may be changed back again, such that the goods are delivered to the wrong address.  
 
 The frauds executed are based on the following business process variants:  
+
+|            | O2C Variant 1  | O2C Variant 2 | O2C Variant 3 |
+| ---------- | -------------- | ------------- | ------------- |
+| **Kickback Fraud** | x | x | x |
+| **Theft of Materials (Larceny)**  | x | x | x |
