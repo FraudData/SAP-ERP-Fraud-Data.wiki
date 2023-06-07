@@ -32,7 +32,7 @@ This data set consists of the SAP traces, which record authority checks within a
 | TIM | time | time of trace |
 | RC | num | return code |
 | ADDITION | cat | additional information on authority check |
-| STAT_COUNT | num | counter for stat  |
+| STAT_COUNT | num | counter for authority check |
 | SAPUSER | cat | SAP user for whom the checked was performed |
 | RFCDEST_ID | num | target system ID |
 | OBJECT | cat | permission object |
