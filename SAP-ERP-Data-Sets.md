@@ -4,8 +4,8 @@ All three data sets contain three target variables:
 | Feature  | Description |
 | ---------- | -------------- |
 | Prozess | "Process" is an integer value between 1 and 32 depending on the business process or fraud variant that these tuples represent. |
-| Fraud | "Fraud" takes the values 0 (no fraud) or 1 (fraud). Here the label is set for the whole process. |
-| Fraud (2.Label) | "Fraud (2.Label)" takes the values 0 (no fraud) or 1 (fraud). Here the label is set for the respective tuples and not for the whole process. |  
+| Fraud | "Fraud" takes the values 0 (no fraud) or 1 (fraud). Here, the label is set for the whole process. |
+| Fraud (2.Label) | "Fraud (2.Label)" takes the values 0 (no fraud) or 1 (fraud). Here, the label is set for the respective tuples and not for the whole process. |  
 
 
 
