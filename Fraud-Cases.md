@@ -41,7 +41,8 @@ Figure 4 provides an overview of the fraud cases in the O2C process. The process
 
 The frauds executed are based on the following business process variants:  
 
-|            | O2C Variant 1  | O2C Variant 2 | O2C Variant 3 |
+|            | O2C Variant 1  | O2C  
+Variant 2 | O2C Variant 3 |
 | ---------- | -------------- | ------------- | ------------- |
 | **Kickback Fraud** | x | 3x (reducing sales price, granting discount for one matrial, granting discount for two materials)  |  |
 | **Theft of Materials (Larceny)**  | x | x | x |
