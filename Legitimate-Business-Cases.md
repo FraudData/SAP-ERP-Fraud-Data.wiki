@@ -7,6 +7,8 @@ The Procure-to-Pay process (also Purchase-to-Pay process or P2P process) is exec
 
 ![Appendix_P2P](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/assets/114564986/f5ec2a16-fc3a-482d-86d5-f81bdd7a868c)
 
+![Appendix_P2P](https://github.com/FraudData/SAP-ERP-Fraud-Data/assets/114564986/09574ad2-67c1-4560-ac1f-ceaf7aee489b)
+
 If no other information is given, only one product is ordered in any other variant as well. In Variant 2 the PO is created without reference to a PR, such that Step 1 is omitted. The same applies to Variant 3. In addition, the release of the PO is omitted since the value of the release limit is not exceeded. Therefore, Step 3 is not required. Variant 4 equals Variant 3. In order to distinguish Variant 4 from Variant 3, two products are ordered. In Variant 5, a PO release is not required (Step 3). Step 1 and Step 3 are omitted in Variant 6. Additionally, after entering the invoice the respective accounting document is changed (using transaction FB02) in a legitimate manner.  
 
 
