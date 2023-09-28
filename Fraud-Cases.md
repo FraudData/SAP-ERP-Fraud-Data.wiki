@@ -4,7 +4,7 @@
 
 Figure 3 illustrates the selected fraud cases in the P2P process. The process steps that distinguish the fraud cases from the legitimate P2P business case are highlighted. The necessary SAP transaction codes are also added. In practice, different variants for each fraud case exist.
 
-![Frauds_P2P](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/assets/114564986/34d6b803-c79b-4e28-bad5-b01c1bbec0db)  
+![Frauds_P2P](https://github.com/FraudData/SAP-ERP-Fraud-Data/assets/114564986/27c51754-2cab-4e3b-9c2c-1fcab69e7b59)
 
 * One-time Vendor Fraud (One-time Accounts) differs only slightly from a regular P2P process. When a purchase order is created, no vendor that exists in the vendor master is selected, but an anonymous general account. For each payment through this account, information on the vendor like address or account number must be entered manually. This can be used to make purchases from a blocked vendor or from an accomplice.  
 * In case of the Vendor Flip Flop, before the outgoing payment is posted, the vendor account is changed and then changed back again. This change makes it possible to redirect a payment to another account, but by changing it back, maintain the appearance that the payment was made to the vendor's account.  
@@ -34,7 +34,7 @@ The frauds executed are based on the following business process variants:
 
 Figure 4 provides an overview of the fraud cases in the O2C process. The process steps that distinguish the fraud cases from the legitimate business cases are highlighted. In addition, the necessary SAP transaction codes are added.
 
-![Frauds_O2C](https://github.com/jonasschnepf/SAP-ERP-Data-for-Fraud-Detection/assets/114564986/900a7ba9-7705-434e-bc5d-d364a0a06d90)
+![Frauds_O2C](https://github.com/FraudData/SAP-ERP-Fraud-Data/assets/114564986/684b62ab-8369-49c3-a8dc-3fb15773e57e)
 
 * Kickback Fraud is also found in the O2C process. However, instead of unduly increasing prices in the purchase order, kickback fraud in the O2C process involves illegitimately decreasing prices in the sales order. Likewise the fraudster may grant unjustified discounts. Fraudster and customer share the amount saved.  
 * In case of Theft of Materials (Larceny), a customer orders goods, but before shipping the address is changed, and afterwards it may be changed back again, such that the goods are delivered to the wrong address.  
